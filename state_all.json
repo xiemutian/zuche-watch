@@ -2,7 +2,7 @@
   "state": "stopped",
   "matches": [],
   "why": "监控租期已结束",
-  "verified_utc": "2026-12-08T04:36:53+00:00",
+  "verified_utc": "2026-12-08T15:53:45+00:00",
   "notification_schema": 2,
   "notification_migrated": false,
   "active": {
